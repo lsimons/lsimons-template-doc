@@ -27,7 +27,7 @@ lockfile = true
 # dependency. `mise up` still works for a deliberate out-of-band bump; read
 # the diff.
 [tools]
-bun = "1.4.4"
+bun = "1.4.5"
 gitleaks = "8.30.1"
 lychee = "0.24.2"
 prek = "0.5.11"
@@ -35,7 +35,7 @@ prek = "0.5.11"
 # Used by `mise run audit`; must match `version:` in the workflow's zizmor
 # job. Renovate bumps both with the same 7-day wait (the preset looks the
 # input up on zizmor's GitHub releases), so they land in the same PR.
-zizmor = "1.32.0"
+zizmor = "1.33.1"
 # Used by `mise run lint`. actionlint shells out to shellcheck for the
 # `run:` blocks in workflows, and silently skips that half if shellcheck is
 # missing, so shellcheck is pinned here too rather than left to the host.
@@ -47,7 +47,7 @@ shellcheck = "0.11.0"
 # bun.lock pins the whole tree, and `mise run spell` runs it from there.
 # Prose lint (`mise run prose`). Its style packages are pinned by URL in
 # .vale.ini and fetched by `mise run prose-sync`.
-vale = "3.27.0"
+vale = "3.28.1"
 
 [tasks.init]
 description = "Rename this template to a new project (see scripts/init.mjs)"
