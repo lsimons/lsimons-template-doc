@@ -31,7 +31,7 @@ jobs:
           fetch-depth: 0
 
       - name: Set up mise
-        uses: jdx/mise-action@924e7c586e33d7d4bae9c14e26c5d22e2beb6e78 # v5.3.0
+        uses: jdx/mise-action@3277a0f272901982804abc53abd93520db809be4 # v5.4.0
         with:
           # Pin mise itself, not only what it installs: the mise.lock
           # checksums and minimum_release_age are enforced by this binary,
@@ -42,8 +42,8 @@ jobs:
           # it leaves alone, so it may lag this pin. Keep the `v`: it is
           # mise's release tag, which Renovate looks up to re-hash `sha256`
           # (mise-action strips it).
-          version: v2026.11.14
-          sha256: 6fa596291e9758106f761fea4f8e7fac6c3e7ff4714d5c0b9a76e16068db14f6
+          version: v2026.11.15
+          sha256: e73c31d180fce11e0852f354f112b1b0d7412f666d725fe3fbb39d1dfb147676
           install: true
           cache: true
 
@@ -98,11 +98,11 @@ jobs:
           persist-credentials: false
 
       - name: Set up mise
-        uses: jdx/mise-action@924e7c586e33d7d4bae9c14e26c5d22e2beb6e78 # v5.3.0
+        uses: jdx/mise-action@3277a0f272901982804abc53abd93520db809be4 # v5.4.0
         with:
           # Pinned like the `build` job; see the comment there.
-          version: v2026.11.14
-          sha256: 6fa596291e9758106f761fea4f8e7fac6c3e7ff4714d5c0b9a76e16068db14f6
+          version: v2026.11.15
+          sha256: e73c31d180fce11e0852f354f112b1b0d7412f666d725fe3fbb39d1dfb147676
           # `bun audit` needs only bun (mise adds --locked itself).
           install_args: bun
           install: true
