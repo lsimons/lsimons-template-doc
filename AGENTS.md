@@ -142,6 +142,10 @@ below after the fact. Write so that it has nothing to say.
 - `mise run site-audit` (`bun audit`) must be clean. CI runs it as its
   own `site-audit` job. It is not in `mise run ci` because it is a network
   call, like `links`, so run it locally before pushing a dependency change.
+  An advisory with no fix and no reachable path may be ignored in the
+  `site-audit` task in `.mise.toml`, never elsewhere: each entry says why
+  it does not apply, and the ignores expire on a date (`IGNORE_UNTIL`),
+  after which the task fails until someone re-checks them.
 - Fix an advisory in a *transitive* package with the `overrides` block in
   `site/package.json`, because `bun update` does not lift a nested
   resolution. Renovate leaves these entries alone (`renovate.json`

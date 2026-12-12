@@ -121,10 +121,41 @@ run = "bun run scripts/gen-favicon.mjs"
 # frozen site install first (`site-install-frozen`). Anything it reports
 # gets pinned up through the `overrides` block in site/package.json — see
 # AGENTS.md.
+#
+# Ignored advisories. Every entry must say why the advisory does not apply
+# here, and must expire, so that it comes back for review instead of being
+# forgotten. `bun audit --ignore` has no expiry of its own, so the task
+# fails once the date in IGNORE_UNTIL has passed.
+#
+# css-what 7.0.0: GHSA-2xp8-p559-r942, GHSA-4x64-245j-54h4 and
+# GHSA-9j36-46c5-8qff, published 2026-12-10, fixed in 8.1.0.
+# Not reachable in this site. css-what is used only by svgo 4.1.0 (directly
+# and via css-select 6.0.0); nothing else in bun.lock depends on either.
+# Astro loads svgo only through `svgoOptimizer`
+# (astro/dist/assets/svg/svgo.js), which runs only when the config enables
+# SVG optimization, and site/astro.config.mjs does not. Even if it did, the
+# input would be this repository's own committed SVGs, not attacker data.
+# Not fixable by upgrading yet: svgo 4.1.0 (the newest) requires css-what
+# ^7, and there is no patched 7.x. Forcing 8.x through an override would put
+# svgo on a major it does not declare support for. When svgo moves to
+# css-what ^8, Renovate brings it in and these entries can go.
 [tasks.site-audit]
 description = "bun audit of the site dependency tree (network; own CI job, not part of `ci`)"
 dir = "site"
-run = "bun audit"
+run = """
+set -e
+IGNORE_UNTIL=20270210 # YYYYMMDD, compared as a number
+if [ "$(date -u +%Y%m%d)" -gt "$IGNORE_UNTIL" ]; then
+  echo "The bun audit ignores in .mise.toml expired on $IGNORE_UNTIL." >&2
+  echo "Re-check each advisory: drop the entry if it is fixed, or renew it" >&2
+  echo "with a new date and reason." >&2
+  exit 1
+fi
+bun audit \\
+  --ignore=GHSA-2xp8-p559-r942 \\
+  --ignore=GHSA-4x64-245j-54h4 \\
+  --ignore=GHSA-9j36-46c5-8qff
+"""
 
 [tasks.site-clean]
 description = "Remove build artifacts"
