@@ -73,6 +73,14 @@ Network Trash Folder
 Temporary Items
 .apdisk
 
+# Build output and dependencies, anywhere in the tree. site/.gitignore covers
+# the site itself; these catch a stray install or build in another directory
+# (docs/ held a stale node_modules/, dist/ and .astro/ after the site moved to
+# site/, one `git add -A` away from being committed).
+node_modules/
+dist/
+.astro/
+
 # Quarto render intermediates
 .quarto/
 
