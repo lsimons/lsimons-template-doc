@@ -37,8 +37,9 @@
 /* Fonts: Merriweather Sans for on-screen/UI (Starlight's global --sl-font, so
    nav/header/sidebar/labels), Merriweather for long-form prose (the rendered
    markdown body), and a system-first monospace stack for code. Font choice
-   doesn't vary by theme, so these live at :root. Webfonts loaded in
-   astro.config.mjs's `head`. */
+   doesn't vary by theme, so these live at :root. The webfonts are
+   self-hosted from the @fontsource packages, listed in astro.config.mjs's
+   `customCss`. */
 :root {
 	--sl-font: 'Merriweather Sans', sans-serif;
 	--sl-font-mono: ui-monospace, 'Cascadia Code', 'JetBrains Mono', 'SF Mono', Menlo, Consolas,
