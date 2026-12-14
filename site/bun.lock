@@ -7,18 +7,18 @@
       "dependencies": {
         "@astrojs/markdown-remark": "7.3.10",
         "@astrojs/starlight": "0.43.2",
-        "@fontsource/merriweather": "5.3.0",
-        "@fontsource/merriweather-sans": "5.3.0",
-        "astro": "7.4.13",
+        "@fontsource/merriweather": "5.3.1",
+        "@fontsource/merriweather-sans": "5.3.1",
+        "astro": "7.4.14",
         "sharp": "0.35.6",
       },
       "devDependencies": {
         "@astrojs/check": "0.9.12",
         "@commitlint/cli": "21.3.0",
         "@commitlint/config-conventional": "21.3.0",
-        "cspell": "10.6.0",
+        "cspell": "10.7.0",
         "markdownlint-cli2": "0.24.2",
-        "playwright": "1.65.1",
+        "playwright": "1.65.2",
         "starlight-links-validator": "0.27.1",
         "typescript": "6.0.3",
       },
@@ -158,21 +158,21 @@
 
     "@conventional-changelog/template": ["@conventional-changelog/template@1.4.1", "", {}, "sha512-mHyyEL0eIEqJ6+aF24+AdZRo4bu4W5GdUiCiCx5X7kfDY51ye8GQJ264uOINObrRSKxtSRCOWPpl9hbOy4UzxQ=="],
 
-    "@cspell/cspell-bundled-dicts": ["@cspell/cspell-bundled-dicts@10.6.0", "", { "dependencies": { "@cspell/dict-ada": "^4.1.1", "@cspell/dict-al": "^1.1.1", "@cspell/dict-aws": "^4.0.17", "@cspell/dict-bash": "^4.2.3", "@cspell/dict-companies": "^3.2.14", "@cspell/dict-cpp": "^7.2.1", "@cspell/dict-cryptocurrencies": "^5.0.5", "@cspell/dict-csharp": "^4.0.8", "@cspell/dict-css": "^4.1.2", "@cspell/dict-dart": "^2.3.2", "@cspell/dict-data-science": "^2.0.17", "@cspell/dict-django": "^4.1.7", "@cspell/dict-docker": "^1.1.17", "@cspell/dict-dotnet": "^5.0.15", "@cspell/dict-elixir": "^4.0.8", "@cspell/dict-en-common-misspellings": "^2.2.7", "@cspell/dict-en-gb-mit": "^3.1.32", "@cspell/dict-en_us": "^4.4.43", "@cspell/dict-filetypes": "^3.0.18", "@cspell/dict-flutter": "^1.1.1", "@cspell/dict-fonts": "^4.0.6", "@cspell/dict-fsharp": "^1.1.1", "@cspell/dict-fullstack": "^3.2.9", "@cspell/dict-gaming-terms": "^1.1.3", "@cspell/dict-git": "^3.1.1", "@cspell/dict-golang": "^6.0.30", "@cspell/dict-google": "^1.0.9", "@cspell/dict-haskell": "^4.0.6", "@cspell/dict-html": "^4.0.16", "@cspell/dict-html-symbol-entities": "^4.0.5", "@cspell/dict-java": "^5.0.12", "@cspell/dict-julia": "^1.1.1", "@cspell/dict-k8s": "^1.0.13", "@cspell/dict-kotlin": "^1.1.1", "@cspell/dict-latex": "^5.1.0", "@cspell/dict-lorem-ipsum": "^4.0.5", "@cspell/dict-lua": "^4.0.8", "@cspell/dict-makefile": "^1.0.5", "@cspell/dict-markdown": "^2.0.18", "@cspell/dict-monkeyc": "^1.1.2", "@cspell/dict-node": "^5.0.9", "@cspell/dict-npm": "^5.2.58", "@cspell/dict-php": "^4.1.3", "@cspell/dict-powershell": "^5.0.17", "@cspell/dict-public-licenses": "^2.0.17", "@cspell/dict-python": "^4.5.4", "@cspell/dict-r": "^2.1.1", "@cspell/dict-ruby": "^5.1.4", "@cspell/dict-rust": "^4.1.2", "@cspell/dict-scala": "^5.0.11", "@cspell/dict-shell": "^1.2.0", "@cspell/dict-software-terms": "^5.4.11", "@cspell/dict-sql": "^2.2.1", "@cspell/dict-svelte": "^1.0.7", "@cspell/dict-swift": "^2.0.6", "@cspell/dict-terraform": "^1.1.4", "@cspell/dict-typescript": "^3.2.3", "@cspell/dict-vue": "^3.0.5", "@cspell/dict-zig": "^1.0.0" } }, "sha512-UTXEbjBjrT42xaLOzDEsy5yC2lPg/76vKXr1c2jKAlFPZm4ypHb/vLtAe7o7FRA12Uf9E/CruCFi24+Nl5BF0A=="],
+    "@cspell/cspell-bundled-dicts": ["@cspell/cspell-bundled-dicts@10.7.0", "", { "dependencies": { "@cspell/dict-ada": "^4.1.1", "@cspell/dict-al": "^1.1.1", "@cspell/dict-aws": "^4.0.17", "@cspell/dict-bash": "^4.2.3", "@cspell/dict-companies": "^3.2.14", "@cspell/dict-cpp": "^7.2.1", "@cspell/dict-cryptocurrencies": "^5.0.5", "@cspell/dict-csharp": "^4.0.8", "@cspell/dict-css": "^4.1.2", "@cspell/dict-dart": "^2.3.2", "@cspell/dict-data-science": "^2.0.17", "@cspell/dict-django": "^4.1.7", "@cspell/dict-docker": "^1.1.17", "@cspell/dict-dotnet": "^5.0.15", "@cspell/dict-elixir": "^4.0.8", "@cspell/dict-en-common-misspellings": "^2.2.7", "@cspell/dict-en-gb-mit": "^3.1.32", "@cspell/dict-en_us": "^4.4.43", "@cspell/dict-filetypes": "^3.0.18", "@cspell/dict-flutter": "^1.1.1", "@cspell/dict-fonts": "^4.0.6", "@cspell/dict-fsharp": "^1.1.1", "@cspell/dict-fullstack": "^3.2.9", "@cspell/dict-gaming-terms": "^1.1.3", "@cspell/dict-git": "^3.1.1", "@cspell/dict-golang": "^6.0.30", "@cspell/dict-google": "^1.0.9", "@cspell/dict-haskell": "^4.0.6", "@cspell/dict-html": "^4.0.16", "@cspell/dict-html-symbol-entities": "^4.0.5", "@cspell/dict-java": "^5.0.12", "@cspell/dict-julia": "^1.1.1", "@cspell/dict-k8s": "^1.0.13", "@cspell/dict-kotlin": "^1.1.1", "@cspell/dict-latex": "^5.1.0", "@cspell/dict-lorem-ipsum": "^4.0.5", "@cspell/dict-lua": "^4.0.8", "@cspell/dict-makefile": "^1.0.5", "@cspell/dict-markdown": "^2.0.18", "@cspell/dict-monkeyc": "^1.1.2", "@cspell/dict-node": "^5.0.9", "@cspell/dict-npm": "^5.2.59", "@cspell/dict-php": "^4.1.3", "@cspell/dict-powershell": "^5.0.17", "@cspell/dict-public-licenses": "^2.0.17", "@cspell/dict-python": "^4.5.4", "@cspell/dict-r": "^2.1.1", "@cspell/dict-ruby": "^5.1.4", "@cspell/dict-rust": "^4.1.2", "@cspell/dict-scala": "^5.0.11", "@cspell/dict-shell": "^1.2.0", "@cspell/dict-software-terms": "^5.4.11", "@cspell/dict-sql": "^2.2.1", "@cspell/dict-svelte": "^1.0.7", "@cspell/dict-swift": "^2.0.6", "@cspell/dict-terraform": "^1.1.4", "@cspell/dict-typescript": "^3.2.3", "@cspell/dict-vue": "^3.0.5", "@cspell/dict-zig": "^1.0.0" } }, "sha512-pPFGNo2Ok03ZZcesNU+hC3aoz8h4bYq0gSMpbMRkrhfxsc+bV3fs1ZEferZ0pJyE3xWroSfn1AyUDT6NBpR08g=="],
 
-    "@cspell/cspell-json-reporter": ["@cspell/cspell-json-reporter@10.6.0", "", { "dependencies": { "@cspell/cspell-types": "10.6.0" } }, "sha512-C+AeJVvKw9eHjgSCIpNeZqFwhfWjAFsh/Pii7aUE0D5D5Z3Wsp3PVVpE+FuVqXifolovvUD9/WAdnF9pXpTVhw=="],
+    "@cspell/cspell-json-reporter": ["@cspell/cspell-json-reporter@10.7.0", "", { "dependencies": { "@cspell/cspell-types": "10.7.0" } }, "sha512-37NaaMRDKgRK8C9AQkeULW7grKeOJaaminPfp76JNRygqqHtGXu6AWC2BismIkesBS3MudjSIT+/DTl8M3Bg5w=="],
 
-    "@cspell/cspell-performance-monitor": ["@cspell/cspell-performance-monitor@10.6.0", "", {}, "sha512-szw9iMx/C1/T7bLFjFL9NsEat/B6aeVe6xHte61S5sgAU2KWLr4TjaFLYsM3S0zLZCekbWGEoNPcpVU+hiPtRA=="],
+    "@cspell/cspell-performance-monitor": ["@cspell/cspell-performance-monitor@10.7.0", "", {}, "sha512-RsBX2qzvLGK9LVQsQ/JVRkKmEMO74QyAgKblfjZJk1fxqRdQZfxvdlJOlhRF9Wfpp0zAsA0VMQAVUd38UBxJyw=="],
 
-    "@cspell/cspell-pipe": ["@cspell/cspell-pipe@10.6.0", "", {}, "sha512-CmmL+y383uFUf1B+uy5Tn5x7tJz0+jHeMaR4FfggYNhtxRnxF8QQ66OCtfQvzQTszOVPhaxutMwJqJ3QBg8R8w=="],
+    "@cspell/cspell-pipe": ["@cspell/cspell-pipe@10.7.0", "", {}, "sha512-FaG2kfiBMgDWaxHAcFDJ5X9l/vlDSEMnvTHRc2MTO6I1P5YD+BijcXpeVEb1824IeyoqWHkmnec9Kv46F6xvkQ=="],
 
-    "@cspell/cspell-resolver": ["@cspell/cspell-resolver@10.6.0", "", { "dependencies": { "global-directory": "^5.0.0" } }, "sha512-bxepi38Ru0crpEGD7vikKgaffe6fAweV6JhQ2wmwYjWCPQr+otgbs4O/1uCkGiR/M1Zf9xjNT2u0KanQKnYlJw=="],
+    "@cspell/cspell-resolver": ["@cspell/cspell-resolver@10.7.0", "", { "dependencies": { "global-directory": "^5.0.0" } }, "sha512-vbTcWScsoFOwTZS9hFc3ri2AtV5/zwlQ3PEOqYfkMnhNL10Yr1KSIlKjlAp4ADPKQNxkWqnyiyvFS8Gam+AFBQ=="],
 
-    "@cspell/cspell-service-bus": ["@cspell/cspell-service-bus@10.6.0", "", {}, "sha512-zGC8JoHP4Y5j62BfnAAjxdOt+noC1qLa+bV07mCG36C+fLTCqW3fAXtwlcB0cnPW09FUGmESemIEYtMzOZqkjw=="],
+    "@cspell/cspell-service-bus": ["@cspell/cspell-service-bus@10.7.0", "", {}, "sha512-kmRYpOTjqDi83ne6v7SQBUhFYgKNYikS06hyWikBTo5uaGLo8VRKbFjy1g97SfNpuXVZYhC1mDQKkpheEeVtNA=="],
 
-    "@cspell/cspell-types": ["@cspell/cspell-types@10.6.0", "", {}, "sha512-QVEVG+PIN9I+vT7XlNGxYGMXcqUahxE6w3gFMI0OPxzh5uOa9OGHKO9B60P55H86YZwg4BeloaU+JSnNd/npew=="],
+    "@cspell/cspell-types": ["@cspell/cspell-types@10.7.0", "", {}, "sha512-XT6NhG8wr3vT9XB2j3qZ6Ki5jUY+zGyVY/3iFUREzjVdxpkyA755N3G8sYa5EOtfzq3SCEIotA2buGgNYzaKhQ=="],
 
-    "@cspell/cspell-worker": ["@cspell/cspell-worker@10.6.0", "", { "dependencies": { "cspell-lib": "10.6.0" } }, "sha512-fDonUd4Vmoqdadht4qwivJu5lAjanJH8oATjiCJVDvjxD7wUAhP5/y+PmBH+IqHOUyRrjFZWx2IabIAMlh2OoA=="],
+    "@cspell/cspell-worker": ["@cspell/cspell-worker@10.7.0", "", { "dependencies": { "cspell-lib": "10.7.0" } }, "sha512-cEuwn8r4NbEtkmC9uJlvXWn0sXw2dereWYdybD8z3sHt9npVvR/07tnwgZWBY/tnL1TN892tPqObd2FLdBe7OQ=="],
 
     "@cspell/dict-ada": ["@cspell/dict-ada@4.1.1", "", {}, "sha512-E+0YW9RhZod/9Qy2gxfNZiHJjCYFlCdI69br1eviQQWB8yOTJX0JHXLs79kOYhSW0kINPVUdvddEBe6Lu6CjGQ=="],
 
@@ -292,13 +292,13 @@
 
     "@cspell/dict-zig": ["@cspell/dict-zig@1.0.0", "", {}, "sha512-XibBIxBlVosU06+M6uHWkFeT0/pW5WajDRYdXG2CgHnq85b0TI/Ks0FuBJykmsgi2CAD3Qtx8UHFEtl/DSFnAQ=="],
 
-    "@cspell/dynamic-import": ["@cspell/dynamic-import@10.6.0", "", { "dependencies": { "@cspell/url": "10.6.0", "import-meta-resolve": "^4.2.0" } }, "sha512-Q9xQ/BhLQGuXJEC0SwAZRPYsYClZ14JBv9Jrhoch6yBF9kQVzZrFUHXizSDxnF0ah0FeAqLExLSr09hr24ZDsA=="],
+    "@cspell/dynamic-import": ["@cspell/dynamic-import@10.7.0", "", { "dependencies": { "@cspell/url": "10.7.0", "import-meta-resolve": "^4.2.0" } }, "sha512-tRY6GLff3/k0lOCScLnkhzsXuv4FZJLL+8/1See9prblO/+60AAzQEipCceNRqZkopafD7O0up8yYBbDaYtwvQ=="],
 
-    "@cspell/filetypes": ["@cspell/filetypes@10.6.0", "", { "dependencies": { "@streetsidesoftware/auto-resolve-map": "^1.0.0" } }, "sha512-y/NGuZGJ9k0zBliawKrGmJn42FLRi1U/r2WI4mjU1FeD2Kl5JDK7gxgovr1uQjXpFONazHaTps9f4w0ISQDuZw=="],
+    "@cspell/filetypes": ["@cspell/filetypes@10.7.0", "", { "dependencies": { "@streetsidesoftware/auto-resolve-map": "^1.0.0" } }, "sha512-PFmwgsUEd2y7sCKYj0VyexVdVn0nziW9fs95ViOad4Hl9pjWG5YdIbZoR6R2Hdgtta9dKMIyINWRCGLHC1JaJQ=="],
 
-    "@cspell/rpc": ["@cspell/rpc@10.6.0", "", {}, "sha512-oKIAX3gRtoLJDSaUhSSC2lq4PAyW8X76Xd3WTEp+vsbRoK6ETYrapg3pzpkA5JF1QCsZHiD1ga4w1JucvbzACA=="],
+    "@cspell/rpc": ["@cspell/rpc@10.7.0", "", {}, "sha512-rBXKUoHuyBV4dUV8AdWvbAsz9je2/mYMfO5eY5RunyWiVXh20Y6KMtiOThJLqlsaMftXNr+ejY9YaBRcw7yBag=="],
 
-    "@cspell/url": ["@cspell/url@10.6.0", "", {}, "sha512-s2aqttFVOR6aVU/P05lsq7zHNyXMYjR3Lz1//sxgCwyKYosZ57zkDhwlTfTSrNAWVkhxhrGDCUE5HGQz6IIgHA=="],
+    "@cspell/url": ["@cspell/url@10.7.0", "", {}, "sha512-TkeLcaSUnmphauoeGNi1LfsMq+cq4OEfDWiQ2fRfq7PBMYKLks01qiTsl/cgi9M3nAuGc018Lu8b8OXrOEwsAA=="],
 
     "@ctrl/tinycolor": ["@ctrl/tinycolor@4.3.2", "", {}, "sha512-2UDbkHfMvSXVPLkj7VEwS9NMtu/miOOwkHGn7loA8zxUROlwpJF1UYqXfaIHIaHD4o5a80ouir6QyXbimLk9fg=="],
 
@@ -330,9 +330,9 @@
 
     "@expressive-code/plugin-text-markers": ["@expressive-code/plugin-text-markers@0.44.4", "", { "dependencies": { "@expressive-code/core": "^0.44.4" } }, "sha512-cfjqsNh4oYikxFeylXKhZ0BxvrwIIztu+g5JFFObYMO3YTmHwv66DrHCh91wTgTGz0q4+Tj/iTIYkngqCpX0Cg=="],
 
-    "@fontsource/merriweather": ["@fontsource/merriweather@5.3.0", "", {}, "sha512-9LpPsNTYzRALj468Uj1K9Usl5eXk991L/kKmcpdWbTF1na9NfMyAXMgUABlMReViU1MYBz9kJ8jEzEOtX9qGDg=="],
+    "@fontsource/merriweather": ["@fontsource/merriweather@5.3.1", "", {}, "sha512-pdgsIA85WYDkEGRhnquVIo6xZ8VC0idOmvprCmy6mb1FTDEdsIxelaXG2jSf+EYrtiAr/Me6/Gz3fUFo6nYeTQ=="],
 
-    "@fontsource/merriweather-sans": ["@fontsource/merriweather-sans@5.3.0", "", {}, "sha512-l8E8wze9DdaDPMmRp8fm4ucMKqLl/rXksrGqxKO6YVtKtt15wRbkcVEmxYNffFMQnEp39G7hKiypRWfVYTbW5w=="],
+    "@fontsource/merriweather-sans": ["@fontsource/merriweather-sans@5.3.1", "", {}, "sha512-/VFrWZxYKWm6kzlOje9B72dtdu6M3L3U/Q73PZaBEJWW1viqwz5NhrBKgkfep3BhaKvKI9X3l8N+pJlfs5e8Ng=="],
 
     "@img/colour": ["@img/colour@1.1.0", "", {}, "sha512-Td76q7j57o/tLVdgS746cYARfSyxk8iEfRxewL9h4OMzYhbW4TAcppl0mT4eyqXddh6L/jwoM75mo7ixa/pCeQ=="],
 
@@ -556,7 +556,7 @@
 
     "astring": ["astring@1.9.0", "", { "bin": { "astring": "bin/astring" } }, "sha512-LElXdjswlqjWrPpJFg1Fx4wpkOCxj1TDHlSV4PlaRxHGWko024xICaa97ZkMfs6DRKlCguiAI+rbXv5GWwXIkg=="],
 
-    "astro": ["astro@7.4.13", "", { "dependencies": { "@astrojs/compiler-rs": "^0.5.3", "@astrojs/internal-helpers": "^0.13.2", "@astrojs/markdown-satteri": "^0.4.10", "@astrojs/runtime": "^0.1.2", "@astrojs/telemetry": "^3.4.2", "@astrojs/vite-plugin-astro": "^0.1.3", "@capsizecss/unpack": "^4.0.1", "@clack/prompts": "^1.9.0", "@oslojs/encoding": "^1.1.0", "am-i-vibing": "^0.5.0", "aria-query": "^5.3.2", "axobject-query": "^4.1.0", "ci-info": "^4.5.0", "cookie": "^2.0.2", "devalue": "^6.0.3", "diff": "^9.0.0", "dset": "^3.1.4", "es-module-lexer": "^3.0.4", "flattie": "^1.1.1", "fontace": "~0.4.1", "get-tsconfig": "5.0.0-beta.6", "github-slugger": "^2.0.0", "html-escaper": "3.0.3", "http-cache-semantics": "^4.3.0", "jsonc-parser": "^3.3.1", "magic-string": "^1.4.5", "magicast": "^0.5.5", "mri": "^1.2.0", "mrmime": "^2.0.1", "neotraverse": "^1.0.2", "obug": "^3.0.0", "p-limit": "^7.3.3", "p-queue": "^10.0.0", "package-manager-detector": "^1.9.0", "piccolore": "^0.1.3", "picomatch": "^4.0.7", "rolldown": "~1.3.2", "shiki": "^4.6.0", "smol-toml": "^1.9.1", "svgo": "^4.1.0", "tinyclip": "^1.0.3", "tinyexec": "^1.3.1", "tinyglobby": "^0.2.17", "tinyps": "^0.5.2", "ultrahtml": "^1.7.0", "unifont": "^1.0.3", "unstorage": "^1.17.6", "verkit": "^0.5.0", "vite": "^8.3.8", "vitefu": "^1.1.3", "xxhash-wasm": "^1.1.0", "zod": "^4.6.7" }, "optionalDependencies": { "sharp": "^0.35.4" }, "peerDependencies": { "@astrojs/markdown-remark": "^7.3.0" }, "optionalPeers": ["@astrojs/markdown-remark"], "bin": { "astro": "./bin/astro.mjs" } }, "sha512-tcpMXEB9jypYzbnzT/g6yxL0jRkFlj3WsvxcWgsxRjPBUE6r81qLo/7kN5GMWz6hC7spzrg6fvCeL2HG0Bl68g=="],
+    "astro": ["astro@7.4.14", "", { "dependencies": { "@astrojs/compiler-rs": "^0.5.3", "@astrojs/internal-helpers": "^0.13.3", "@astrojs/markdown-satteri": "^0.4.10", "@astrojs/runtime": "^0.1.3", "@astrojs/telemetry": "^3.4.2", "@astrojs/vite-plugin-astro": "^0.1.4", "@capsizecss/unpack": "^4.0.1", "@clack/prompts": "^1.9.0", "@oslojs/encoding": "^1.1.0", "am-i-vibing": "^0.5.0", "aria-query": "^5.3.2", "axobject-query": "^4.1.0", "ci-info": "^4.5.0", "cookie": "^2.0.2", "devalue": "^6.0.4", "diff": "^9.0.0", "dset": "^3.1.4", "es-module-lexer": "^3.0.5", "flattie": "^1.1.1", "fontace": "~0.4.1", "get-tsconfig": "5.0.0-beta.6", "github-slugger": "^2.0.0", "html-escaper": "3.0.3", "http-cache-semantics": "^4.3.0", "jsonc-parser": "^3.3.1", "magic-string": "^1.4.5", "magicast": "^0.5.5", "mri": "^1.2.0", "mrmime": "^2.0.1", "neotraverse": "^1.0.2", "obug": "^3.0.0", "p-limit": "^7.3.3", "p-queue": "^10.0.0", "package-manager-detector": "^1.9.0", "piccolore": "^0.1.3", "picomatch": "^4.0.7", "rolldown": "~1.3.4", "shiki": "^4.6.0", "smol-toml": "^1.9.1", "svgo": "^4.1.0", "tinyclip": "^1.0.3", "tinyexec": "^1.4.0", "tinyglobby": "^0.2.17", "tinyps": "^0.5.2", "ultrahtml": "^1.7.0", "unifont": "^1.0.3", "unstorage": "^1.17.6", "verkit": "^0.5.0", "vite": "^8.4.0", "vitefu": "^1.1.4", "xxhash-wasm": "^1.1.0", "zod": "^4.6.7" }, "optionalDependencies": { "sharp": "^0.35.4" }, "peerDependencies": { "@astrojs/markdown-remark": "^7.3.0" }, "optionalPeers": ["@astrojs/markdown-remark"], "bin": { "astro": "./bin/astro.mjs" } }, "sha512-sMmTJj1MqMUTp0XgV0Hiz9K1KQoS5nEzMNYNtUV23fMdExW0a10P1Z+Or8hm+znnEwcivHO5iuH1LwH6Gp+txg=="],
 
     "astro-expressive-code": ["astro-expressive-code@0.44.4", "", { "dependencies": { "rehype-expressive-code": "^0.44.4", "url-extras": "^0.1.0" }, "peerDependencies": { "astro": "^4.0.0-beta || ^5.0.0-beta || ^3.3.0 || ^6.0.0-beta || ^7.0.0" } }, "sha512-TxdQ/E1xP7P6gq9Z5XHuLNpWzgOP2xz7aKyW3w2FDkIOkXbcyXh/C7of7E+NYIX3Ws2Oq+Aaliuwy/ewavH+UQ=="],
 
@@ -620,23 +620,23 @@
 
     "crossws": ["crossws@0.3.5", "", { "dependencies": { "uncrypto": "^0.1.3" } }, "sha512-ojKiDvcmByhwa8YYqbQI/hg7MEU0NC03+pSdEq4ZUnZR9xXpwk7E43SMNGkn+JxJGPFtNvQ48+vV2p+P1ml5PA=="],
 
-    "cspell": ["cspell@10.6.0", "", { "dependencies": { "@cspell/cspell-json-reporter": "10.6.0", "@cspell/cspell-performance-monitor": "10.6.0", "@cspell/cspell-pipe": "10.6.0", "@cspell/cspell-types": "10.6.0", "@cspell/cspell-worker": "10.6.0", "@cspell/dynamic-import": "10.6.0", "@cspell/url": "10.6.0", "@streetsidesoftware/unindent": "^1.0.1", "ansi-regex": "^6.6.0", "chalk": "^6.0.1", "chalk-template": "^1.1.3", "commander": "^15.1.0", "cspell-config-lib": "10.6.0", "cspell-dictionary": "10.6.0", "cspell-gitignore": "10.6.0", "cspell-glob": "10.6.0", "cspell-io": "10.6.0", "cspell-lib": "10.6.0", "flatted": "^3.4.4", "semver": "^7.8.6", "tinyglobby": "^0.2.17" }, "bin": { "cspell": "bin.mjs", "cspell-esm": "bin.mjs" } }, "sha512-MGxaUTMYZmldg41nao2D4ToSBUi1aDPROmxN7vQlB7msHp5s2zlM9klYIazlygY+OwkX/adYLY1VOFsPQPMlbA=="],
+    "cspell": ["cspell@10.7.0", "", { "dependencies": { "@cspell/cspell-json-reporter": "10.7.0", "@cspell/cspell-performance-monitor": "10.7.0", "@cspell/cspell-pipe": "10.7.0", "@cspell/cspell-types": "10.7.0", "@cspell/cspell-worker": "10.7.0", "@cspell/dynamic-import": "10.7.0", "@cspell/url": "10.7.0", "@streetsidesoftware/unindent": "^1.0.1", "ansi-regex": "^6.6.0", "chalk": "^6.0.1", "chalk-template": "^1.1.3", "commander": "^15.1.0", "cspell-config-lib": "10.7.0", "cspell-dictionary": "10.7.0", "cspell-gitignore": "10.7.0", "cspell-glob": "10.7.0", "cspell-io": "10.7.0", "cspell-lib": "10.7.0", "flatted": "^3.4.4", "semver": "^7.8.6", "tinyglobby": "^0.2.17" }, "bin": { "cspell": "bin.mjs", "cspell-esm": "bin.mjs" } }, "sha512-FsWEEjv/96sm/s+B7rNyfpn75JR7Aj/T1NHmItKWh6+Tsw9WqWHfAAAT7wU3i7EoBFQnXU/3oQScdgen4maufg=="],
 
-    "cspell-config-lib": ["cspell-config-lib@10.6.0", "", { "dependencies": { "@cspell/cspell-types": "10.6.0", "comment-json": "^5.0.0", "smol-toml": "^1.9.1", "yaml": "^2.9.1" } }, "sha512-/6IVSIq7A6AtS9mpZhStLump/5GKbaifBJBVJ7kprfAwLbCfWREoT7kwZRFJaOZSSJCO6Mvuk+UysDCRDtRssg=="],
+    "cspell-config-lib": ["cspell-config-lib@10.7.0", "", { "dependencies": { "@cspell/cspell-types": "10.7.0", "comment-json": "^5.0.0", "smol-toml": "^1.9.1", "yaml": "^2.9.1" } }, "sha512-ug16l4PQix5Ux/qJNfivgvW/m6nQ80Yx8gbqJjjJ1A82kqYDQcLd3xno8iaLoOcQ5mILcmIcStZkVCptdT1yUA=="],
 
-    "cspell-dictionary": ["cspell-dictionary@10.6.0", "", { "dependencies": { "@cspell/cspell-performance-monitor": "10.6.0", "@cspell/cspell-pipe": "10.6.0", "@cspell/cspell-types": "10.6.0", "@streetsidesoftware/auto-resolve-map": "^1.0.0", "cspell-trie-lib": "10.6.0", "fast-equals": "^6.4.1" } }, "sha512-erzwwga88qKb5K8m7KPuWWO3YRo4/lCm2yzSLO7/Ce8nMOtNVCz1akAlPI8jD+34Q0LKw+cjOPcVwfeuRfHC1w=="],
+    "cspell-dictionary": ["cspell-dictionary@10.7.0", "", { "dependencies": { "@cspell/cspell-performance-monitor": "10.7.0", "@cspell/cspell-pipe": "10.7.0", "@cspell/cspell-types": "10.7.0", "@streetsidesoftware/auto-resolve-map": "^1.0.0", "cspell-trie-lib": "10.7.0", "fast-equals": "^6.4.2" } }, "sha512-/4RZkPwSsuwRyA/fSQDEq8jR1jf1FJiGuUOmlJo9clNhIAoWWe73c6osZzQqwtzJoRtF+tfNPrPiCm6tyD3M9Q=="],
 
-    "cspell-gitignore": ["cspell-gitignore@10.6.0", "", { "dependencies": { "@cspell/url": "10.6.0", "cspell-glob": "10.6.0", "cspell-io": "10.6.0" }, "bin": { "cspell-gitignore": "bin.mjs" } }, "sha512-46wHLwFONB6fatOrGHoDzMICpwfVBZT0pUov9DiyWTbaJ7vc+9urjKfDd8M+5sIRPLOpECruvAj9F6WiRgWH8g=="],
+    "cspell-gitignore": ["cspell-gitignore@10.7.0", "", { "dependencies": { "@cspell/url": "10.7.0", "cspell-glob": "10.7.0", "cspell-io": "10.7.0" }, "bin": { "cspell-gitignore": "bin.mjs" } }, "sha512-J8BPtXesJH9rgdHbSVidmUi/D8QpXDGrX78dEJv504wuFWwYexu7tPaNKP2q2lhe0YNcN+3pkATLcIgbMQdLAw=="],
 
-    "cspell-glob": ["cspell-glob@10.6.0", "", { "dependencies": { "@cspell/url": "10.6.0", "picomatch": "^4.0.7" } }, "sha512-Ktn7gviyf2oYmYqqaX+E4srHtu1J71J3aClFv/7AMGbNci9B1x8ZXx+R+7pebnKuj7yMdFy9unfs4460s8+Hhg=="],
+    "cspell-glob": ["cspell-glob@10.7.0", "", { "dependencies": { "@cspell/url": "10.7.0", "picomatch": "^4.0.7" } }, "sha512-+W2GJsWbblPLSnZaniokdviwdFsfs9hTYexUTVXjMQF9PjeWum8r+sCmYxP4kpOfO3dM8aeAZfKFIm1ErJOeMw=="],
 
-    "cspell-grammar": ["cspell-grammar@10.6.0", "", { "dependencies": { "@cspell/cspell-pipe": "10.6.0", "@cspell/cspell-types": "10.6.0" }, "bin": { "cspell-grammar": "bin.mjs" } }, "sha512-Nojtr+tvEVYwJZIu7AMQlikzsuSLZxmPLW/rfnpIFe/r6ZKue/5KFfIAItipE6kCWfqTnEFSeeX1v1W+X2/SSg=="],
+    "cspell-grammar": ["cspell-grammar@10.7.0", "", { "dependencies": { "@cspell/cspell-pipe": "10.7.0", "@cspell/cspell-types": "10.7.0" }, "bin": { "cspell-grammar": "bin.mjs" } }, "sha512-oVH6BQe5NQz8cqClXer0TTPWrs4EAhQipT+35rcSkx0rOkKqBXPox/x4z0wg+/kKtuOzQJN8CBLJIQtFBI4YKQ=="],
 
-    "cspell-io": ["cspell-io@10.6.0", "", { "dependencies": { "@cspell/cspell-service-bus": "10.6.0", "@cspell/url": "10.6.0" } }, "sha512-pNLId+fnslvTnVgqlrkbf9N5blKUkclilCzIH/jTW0+6XAQBjWk+LPYZrCP2f66XtICtnkz/4HMM9SnzWryRbA=="],
+    "cspell-io": ["cspell-io@10.7.0", "", { "dependencies": { "@cspell/cspell-service-bus": "10.7.0", "@cspell/url": "10.7.0" } }, "sha512-V1n0iarOlbh74lCB/IUaXoUd3PtPFE2USngZqRn3T+DT6fPXfZzDTaO+kXoTBfyM2bcrLeIsm0i2+jYgPeV4MA=="],
 
-    "cspell-lib": ["cspell-lib@10.6.0", "", { "dependencies": { "@cspell/cspell-bundled-dicts": "10.6.0", "@cspell/cspell-performance-monitor": "10.6.0", "@cspell/cspell-pipe": "10.6.0", "@cspell/cspell-resolver": "10.6.0", "@cspell/cspell-types": "10.6.0", "@cspell/dynamic-import": "10.6.0", "@cspell/filetypes": "10.6.0", "@cspell/rpc": "10.6.0", "@cspell/url": "10.6.0", "@streetsidesoftware/auto-resolve-map": "^1.0.0", "cspell-config-lib": "10.6.0", "cspell-dictionary": "10.6.0", "cspell-glob": "10.6.0", "cspell-grammar": "10.6.0", "cspell-io": "10.6.0", "cspell-trie-lib": "10.6.0", "env-paths": "^4.0.0", "gensequence": "^8.0.8", "import-fresh": "^4.0.1", "resolve-from": "^5.0.0", "vscode-languageserver-textdocument": "^1.0.16", "vscode-uri": "^3.2.0", "xdg-basedir": "^5.1.0" } }, "sha512-6meCLhMFfxYNG3/DnsjDEcX7e/f7bQ2PlE0xz/afb7wosNrjWaHEjtbXH6iHlB8dxCv3ArAMgL5pNP73fNEc6A=="],
+    "cspell-lib": ["cspell-lib@10.7.0", "", { "dependencies": { "@cspell/cspell-bundled-dicts": "10.7.0", "@cspell/cspell-performance-monitor": "10.7.0", "@cspell/cspell-pipe": "10.7.0", "@cspell/cspell-resolver": "10.7.0", "@cspell/cspell-types": "10.7.0", "@cspell/dynamic-import": "10.7.0", "@cspell/filetypes": "10.7.0", "@cspell/rpc": "10.7.0", "@cspell/url": "10.7.0", "@streetsidesoftware/auto-resolve-map": "^1.0.0", "cspell-config-lib": "10.7.0", "cspell-dictionary": "10.7.0", "cspell-glob": "10.7.0", "cspell-grammar": "10.7.0", "cspell-io": "10.7.0", "cspell-trie-lib": "10.7.0", "env-paths": "^4.0.0", "gensequence": "^8.0.8", "import-fresh": "^4.0.1", "resolve-from": "^5.0.0", "vscode-languageserver-textdocument": "^1.0.16", "vscode-uri": "^3.2.0", "xdg-basedir": "^5.1.0" } }, "sha512-vSlOY5WQL+FtvZURR1RHbMKA13q1xfzylv7AObe4eX2zArZXPv5R+KxJ7dFNkQEX9onFkm7sExJ+FJ8LDyLY/w=="],
 
-    "cspell-trie-lib": ["cspell-trie-lib@10.6.0", "", { "peerDependencies": { "@cspell/cspell-types": "10.6.0" } }, "sha512-wLUqpTl1HPqDmsjn1MrGNcA6+iBMxmZF9DJt8M90eH181fvxs6geb96JFy3nzWVrOWMOnFaYQtK2aNKGbmqsDw=="],
+    "cspell-trie-lib": ["cspell-trie-lib@10.7.0", "", { "peerDependencies": { "@cspell/cspell-types": "10.7.0" } }, "sha512-I974rjJSZSPAjudNysEQFnD+/xrNwYOMXaQKKYi2PFuQVoFLO51luNZV+WX5x8i/FyoWEoL30BsH0SVVCKBjRA=="],
 
     "css-select": ["css-select@6.0.0", "", { "dependencies": { "boolbase": "^1.0.0", "css-what": "^7.0.0", "domhandler": "^5.0.3", "domutils": "^3.2.2", "nth-check": "^2.1.1" } }, "sha512-rZZVSLle8v0+EY8QAkDWrKhpgt6SA5OtHsgBnsj6ZaLb5dmDVOWUDtQitd9ydxxvEjhewNudS6eTVU7uOyzvXw=="],
 
@@ -1108,9 +1108,9 @@
 
     "picomatch": ["picomatch@4.0.7", "", {}, "sha512-qcJu88Q2IWqJsDD529JKMdwGm/dvInW4HvQnRwiH9JtihJvzGOscDtHE3x1pBKeUOTysQ8kVmLnJ2kJu7yhcGA=="],
 
-    "playwright": ["playwright@1.65.1", "", { "dependencies": { "playwright-core": "1.65.1" }, "bin": { "playwright": "cli.js" } }, "sha512-vJ1FuoOrNwOKHUIVEvSt3jT1L+wjjDpwhwIstKtfvTh8XIG4FG4bIFuvNdMxi81LGfAhUgUZleVFaOLY4RIUUw=="],
+    "playwright": ["playwright@1.65.2", "", { "dependencies": { "playwright-core": "1.65.2" }, "bin": { "playwright": "cli.js" } }, "sha512-Bfg9lfUnqknFzjWrvz2GMckl656TWYwDHiR+T8MQK1V+Sp1D+ODuxpcsnMQ31BYH+LBiKs6kXRMInesqO8F41w=="],
 
-    "playwright-core": ["playwright-core@1.65.1", "", { "bin": { "playwright-core": "cli.js" } }, "sha512-hqPpz7blSMPxWVdoeE1yiBSzXsKiVOd2k+kjCvmUywD2GPO2Dd9HfcWnq9NN0GHbNZDFgZ9JfBFr+X5/BLo0qw=="],
+    "playwright-core": ["playwright-core@1.65.2", "", { "bin": { "playwright-core": "cli.js" } }, "sha512-aHu9F46Mx5ha9iiB+VLZMUUtex3PBw4am9MHptc0IXaJhz++6YXsH96eEyThwCwMkIUiB8TdZcwXqnb3xKDzmA=="],
 
     "postcss": ["postcss@8.5.34", "", { "dependencies": { "nanoid": "^3.3.20", "picocolors": "^1.1.1", "source-map-js": "^1.2.4" } }, "sha512-P1Qzj0XXZjMda74C7qiVnBG90UKNbyNUAOeQRBW8X63RsIMV57gevRqjnkELdwtZ/S2/uQFksJhmwuN8xShLPw=="],
 

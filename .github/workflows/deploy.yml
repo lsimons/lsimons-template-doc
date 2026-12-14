@@ -28,7 +28,7 @@ jobs:
           persist-credentials: false
 
       - name: Set up mise
-        uses: jdx/mise-action@3277a0f272901982804abc53abd93520db809be4 # v5.4.0
+        uses: jdx/mise-action@7e2b3c3d1450331892809a84e22e30e3f52c1e92 # v5.5.0
         with:
           # Pin mise itself, not only what it installs: the mise.lock
           # checksums and minimum_release_age are enforced by this binary,
@@ -39,8 +39,8 @@ jobs:
           # it leaves alone, so it may lag this pin. Keep the `v`: it is
           # mise's release tag, which Renovate looks up to re-hash `sha256`
           # (mise-action strips it).
-          version: v2026.11.15
-          sha256: e73c31d180fce11e0852f354f112b1b0d7412f666d725fe3fbb39d1dfb147676
+          version: v2026.12.5
+          sha256: 144e9d71401f86e975375a1b466e8ee419f2e0c3f7a5d5d217e436545e1cc624
           # This job only builds the site, so install only bun (mise adds
           # --locked itself). The lint tools are not needed on the runner
           # that produces the Pages artifact.
