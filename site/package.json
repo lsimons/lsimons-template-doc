@@ -13,18 +13,18 @@
   "dependencies": {
     "@astrojs/markdown-remark": "7.3.10",
     "@astrojs/starlight": "0.43.2",
-    "@fontsource/merriweather": "5.3.0",
-    "@fontsource/merriweather-sans": "5.3.0",
-    "astro": "7.4.13",
+    "@fontsource/merriweather": "5.3.1",
+    "@fontsource/merriweather-sans": "5.3.1",
+    "astro": "7.4.14",
     "sharp": "0.35.6"
   },
   "devDependencies": {
     "@astrojs/check": "0.9.12",
     "@commitlint/cli": "21.3.0",
     "@commitlint/config-conventional": "21.3.0",
-    "cspell": "10.6.0",
+    "cspell": "10.7.0",
     "markdownlint-cli2": "0.24.2",
-    "playwright": "1.65.1",
+    "playwright": "1.65.2",
     "starlight-links-validator": "0.27.1",
     "typescript": "6.0.3"
   },
