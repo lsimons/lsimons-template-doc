@@ -47,7 +47,7 @@ shellcheck = "0.12.0"
 # bun.lock pins the whole tree, and `mise run spell` runs it from there.
 # Prose lint (`mise run prose`). Its style packages are pinned by URL in
 # .vale.ini and fetched by `mise run prose-sync`.
-vale = "3.30.0"
+vale = "3.31.0"
 
 [tasks.init]
 description = "Rename this template to a new project (see scripts/init.mjs)"
