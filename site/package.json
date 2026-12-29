@@ -12,10 +12,10 @@
   },
   "dependencies": {
     "@astrojs/markdown-remark": "7.4.0",
-    "@astrojs/starlight": "0.43.3",
+    "@astrojs/starlight": "0.43.4",
     "@fontsource/merriweather": "5.3.1",
     "@fontsource/merriweather-sans": "5.3.1",
-    "astro": "7.5.1",
+    "astro": "7.5.3",
     "sharp": "0.35.6"
   },
   "devDependencies": {
@@ -23,8 +23,8 @@
     "@commitlint/cli": "21.3.0",
     "@commitlint/config-conventional": "21.3.0",
     "cspell": "10.7.0",
-    "markdownlint-cli2": "0.24.2",
-    "playwright": "1.66.0",
+    "markdownlint-cli2": "0.25.0",
+    "playwright": "1.66.1",
     "starlight-links-validator": "0.27.2",
     "typescript": "6.0.3"
   },
